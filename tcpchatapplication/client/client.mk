@@ -6,15 +6,15 @@
 ProjectName            :=client
 ConfigurationName      :=Debug
 WorkspaceConfiguration :=Debug
-WorkspacePath          :=/home/harsh1695/office/tcpchatapplication/tcpchatapplication
-ProjectPath            :=/home/harsh1695/office/tcpchatapplication/tcpchatapplication/client
+WorkspacePath          :=/home/harsh1695/tcpchatapplication/tcpchatapplication
+ProjectPath            :=/home/harsh1695/tcpchatapplication/tcpchatapplication/client
 IntermediateDirectory  :=$(ConfigurationName)
 OutDir                 := $(IntermediateDirectory)
 CurrentFileName        :=
 CurrentFilePath        :=
 CurrentFileFullPath    :=
 User                   :=HARSH RAJ SINGH
-Date                   :=02/09/25
+Date                   :=04/09/25
 CodeLitePath           :=/home/harsh1695/.codelite
 LinkerName             :=/usr/bin/g++
 SharedObjectLinkerName :=/usr/bin/g++ -shared -fPIC
@@ -95,7 +95,7 @@ PreBuild:
 ##
 $(IntermediateDirectory)/main.c$(ObjectSuffix): main.c
 	@$(CC) $(CFLAGS) $(IncludePath) -MG -MP -MT$(IntermediateDirectory)/main.c$(ObjectSuffix) -MF$(IntermediateDirectory)/main.c$(DependSuffix) -MM main.c
-	$(CC) $(SourceSwitch) "/home/harsh1695/office/tcpchatapplication/tcpchatapplication/client/main.c" $(CFLAGS) $(ObjectSwitch)$(IntermediateDirectory)/main.c$(ObjectSuffix) $(IncludePath)
+	$(CC) $(SourceSwitch) "/home/harsh1695/tcpchatapplication/tcpchatapplication/client/main.c" $(CFLAGS) $(ObjectSwitch)$(IntermediateDirectory)/main.c$(ObjectSuffix) $(IncludePath)
 $(IntermediateDirectory)/main.c$(PreprocessSuffix): main.c
 	$(CC) $(CFLAGS) $(IncludePath) $(PreprocessOnlySwitch) $(OutputSwitch) $(IntermediateDirectory)/main.c$(PreprocessSuffix) main.c
 

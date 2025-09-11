@@ -3,8 +3,8 @@
   <Project Name="server" Path="server/server.project" Active="No"/>
   <Project Name="client" Path="client/client.project" Active="No"/>
   <Project Name="serverrefine" Path="serverrefine/serverrefine.project" Active="No"/>
-  <Project Name="clientrefine" Path="clientrefine/clientrefine.project" Active="No"/>
-  <Project Name="serverchat" Path="serverchat/serverchat.project" Active="Yes"/>
+  <Project Name="clientrefine" Path="clientrefine/clientrefine.project" Active="Yes"/>
+  <Project Name="serverchat" Path="serverchat/serverchat.project" Active="No"/>
   <BuildMatrix>
     <WorkspaceConfiguration Name="Debug">
       <Environment/>

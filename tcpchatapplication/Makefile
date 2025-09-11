@@ -1,8 +1,8 @@
 .PHONY: clean All
 
 All:
-	@echo "----------Building project:[ serverchat - Debug ]----------"
-	@cd "serverchat" && "$(MAKE)" -f  "serverchat.mk"
+	@echo "----------Building project:[ serverrefine - Debug ]----------"
+	@cd "serverrefine" && "$(MAKE)" -f  "serverrefine.mk"
 clean:
-	@echo "----------Cleaning project:[ serverchat - Debug ]----------"
-	@cd "serverchat" && "$(MAKE)" -f  "serverchat.mk" clean
+	@echo "----------Cleaning project:[ serverrefine - Debug ]----------"
+	@cd "serverrefine" && "$(MAKE)" -f  "serverrefine.mk" clean

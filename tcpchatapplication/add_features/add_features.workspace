@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="add_features" Database="" Version="10000">
+  <Project Name="status_configfilr_client" Path="status_configfilr_client/status_configfilr_client.project" Active="No"/>
+  <Project Name="staus_loger_server" Path="status_config_logger/status_config_logger.project" Active="No"/>
+  <Project Name="status_client" Path="status_client/status_client.project" Active="No"/>
+  <Project Name="pool_thread_server" Path="pool_thread_server/pool_thread_server.project" Active="Yes"/>
+  <Project Name="thread_client" Path="thread_client/thread_client.project" Active="No"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug">
+      <Environment/>
+      <Project Name="status_configfilr_client" ConfigName="Debug"/>
+      <Project Name="staus_loger_server" ConfigName="Debug"/>
+      <Project Name="status_client" ConfigName="Debug"/>
+      <Project Name="pool_thread_server" ConfigName="Debug"/>
+      <Project Name="thread_client" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Release">
+      <Environment/>
+      <Project Name="status_configfilr_client" ConfigName="Release"/>
+      <Project Name="staus_loger_server" ConfigName="Release"/>
+      <Project Name="status_client" ConfigName="Release"/>
+      <Project Name="pool_thread_server" ConfigName="Release"/>
+      <Project Name="thread_client" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>
